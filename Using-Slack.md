@@ -20,7 +20,7 @@ Type `/whois @username` to learn more about another user
 And `growbot` to reward people:
 
 ```
-props @fedora for adding me to #random
+props @username for adding me to #random
 ```
 
 ## Some useful tips
